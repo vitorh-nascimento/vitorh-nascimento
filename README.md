@@ -57,8 +57,18 @@ Sempre busco constantemente a excelência acadêmica e técnica. Aqui estão os 
 </td>
 
 <td align="center">
+<a href="https://credentials.databricks.com/70c44a93-2b00-4488-aff8-ef0f0ad8e05a#acc.mGljQETd" target="_blank">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/154143799" alt="Data Engineer Associate" width="150px">
+</a>
+
+<br> <a href="https://credentials.databricks.com/70c44a93-2b00-4488-aff8-ef0f0ad8e05a#acc.mGljQETd" target="_blank" style="text-decoration: none; color: black;">
+    <b>Academy Accreditation - Databricks Fundamentals</b>
+</a>
+</td>
+
+<td align="center">
 <a href="https://credentials.databricks.com/307d92a0-50ab-43a6-9fb4-c8bb8ccfce65" target="_blank">
-    <img src="https://templates.images.credential.net/17613128948123067507712718351377.png" alt="Data Engineer Associate" width="150px">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/161981151" alt="Data Engineer Associate" width="150px">
 </a>
 
 <br> <a href="https://credentials.databricks.com/307d92a0-50ab-43a6-9fb4-c8bb8ccfce65" target="_blank" style="text-decoration: none; color: black;">
@@ -68,10 +78,20 @@ Sempre busco constantemente a excelência acadêmica e técnica. Aqui estão os 
 
 <td align="center">
 <a href="https://credentials.databricks.com/3125cbab-7ca1-4fd0-9dba-180b9892a681" target="_blank">
-    <img src="https://templates.images.credential.net/17613142169854613128812680335273.png" alt=" Data Engineer Professional" width="150px">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/170346813" alt=" Data Engineer Professional" width="150px">
 </a>
 
 <br> <a href="https://credentials.databricks.com/3125cbab-7ca1-4fd0-9dba-180b9892a681" target="_blank" style="text-decoration: none; color: black;">
     <b>Databricks Certified Data Engineer Professional</b>
+</a>
+</td>
+
+<td align="center">
+<a href="https://credentials.databricks.com/91c82fc6-53cc-4b45-8439-09d6abae74cc#acc.W6ePb7IS" target="_blank">
+    <img src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/172066552" alt="Data Analyst Associate" width="150px">
+</a>
+
+<br> <a href="https://credentials.databricks.com/91c82fc6-53cc-4b45-8439-09d6abae74cc#acc.W6ePb7IS" target="_blank" style="text-decoration: none; color: black;">
+    <b>Databricks Certified Data Analyst Associate</b>
 </a>
 </td>
