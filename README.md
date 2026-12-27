@@ -1,41 +1,77 @@
-<h1 align="center">Olá, eu sou o Vitor Hugo 👋</h1>
+<img src="assets/capa.webp" alt="Vitor Hugo Nascimento, engenheiro de dados e mentor técnico" width="100%">
 
-<p align="center">
-  <b>Lead Data Engineer & Technical Mentor</b><br>
-  Databricks · Lakehouse · Azure · Business Intelligence
-</p>
+Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas e aplicativos que resolvem problemas do dia a dia.
 
-<p align="center">
-  <a href="mailto:vitor.nascimentoprofessional@outlook.com"><img src="https://img.shields.io/badge/-Outlook-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Outlook"></a>
-  <a href="https://www.linkedin.com/in/vitor-hugo-nascimento/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/vitor-hugo-nascimento/) · [E-mail](mailto:vitor.nascimentoprofessional@outlook.com) · Matão, São Paulo
 
----
+## Projetos de dados
 
-## 👨‍💻 Sobre mim
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vitorh-nascimento/databricks-genie-ops"><img src="assets/genieops.webp" alt="Painel do Databricks GenieOps" width="100%"></a><br>
+      <b><a href="https://github.com/vitorh-nascimento/databricks-genie-ops">Databricks GenieOps</a></b><br>
+      Trata os Genie Spaces como código. Cada mudança passa por verificação e testes antes de ir de dev para qa e prod, com backup antes de publicar.<br>
+      <sub>Python, Databricks, FastAPI, React</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vitorh-nascimento/meeting-video-intelligence"><img src="assets/meeting.webp" alt="Resumo de uma reunião no Meeting &amp; Video Intelligence" width="100%"></a><br>
+      <b><a href="https://github.com/vitorh-nascimento/meeting-video-intelligence">Meeting &amp; Video Intelligence</a></b><br>
+      Transforma gravações e transcrições em resumo, decisões e pendências. Responde perguntas e cita o minuto do vídeo. Pode rodar inteiro no seu computador.<br>
+      <sub>Python, FastAPI, React, Databricks opcional</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/vitorh-nascimento/Energy-Our-World-in-Data"><img src="assets/energia.webp" alt="Camadas Bronze, Silver e Gold do projeto" width="100%"></a><br>
+      <b><a href="https://github.com/vitorh-nascimento/Energy-Our-World-in-Data">Energia no mundo</a></b><br>
+      Pipeline em camadas com os dados públicos de energia do Our World in Data. A camada Gold está em andamento.<br>
+      <sub>Databricks, PySpark, SQL, Databricks Jobs</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/vida-anotada.webp" alt="Fila de entrada do Vida Anotada com compras fictícias" width="100%"><br>
+      <b>Vida Anotada</b><br>
+      Sistema que construí para uso próprio. Compras que chegam por e-mail, Telegram ou arquivo recebem categoria e esperam meu ok. Não está aberto ao público.<br>
+      <sub>Python, FastAPI, SQLite, React, Ollama e Gemini</sub>
+    </td>
+  </tr>
+</table>
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela **FATEC Taquaritinga** e tenho MBA em **Data Science & Analytics pela USP/ESALQ**. Atuo com dados desde **2021**, em engenharia de dados, Business Intelligence e análise. Entrego pipelines confiáveis, plataformas Lakehouse e dashboards que transformam dados em decisões de negócio.
+## Aplicativos
 
-- 🏗️ Plataformas Lakehouse no Databricks, com governança centralizada
-- 🔄 Pipelines ETL/ELT e camadas semânticas com Azure Data Factory, SQL e Python
-- 📊 Dashboards e indicadores no Power BI
-- 🧑‍🏫 Formação e mentoria de novos profissionais de dados
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://quem-fica-mu.vercel.app/"><img src="assets/quem-fica.webp" alt="Tela de presença do Quem Fica" width="100%"></a><br>
+      <b><a href="https://quem-fica-mu.vercel.app/">Quem Fica</a></b><br>
+      Organiza o jogo da semana: presença, times, placar e Pix.<br>
+      <sub>PWA em JavaScript e Firebase</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://helian-financas.helianapp.workers.dev/"><img src="assets/mes-em-flor.webp" alt="Tela de cartões do Mês em Flor" width="100%"></a><br>
+      <b><a href="https://helian-financas.helianapp.workers.dev/">Mês em Flor</a></b><br>
+      Mostra em qual fatura cada compra cai e quanto do mês já está comprometido.<br>
+      <sub>React, TypeScript, Firebase e Capacitor</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://helian-extrato.vercel.app"><img src="assets/falta-em-casa.webp" alt="Resumo do mês no Falta em Casa" width="100%"></a><br>
+      <b><a href="https://helian-extrato.vercel.app">Falta em Casa</a></b><br>
+      Controla o mercado de casa: a meta do mês, a lista, a despensa e os preços.<br>
+      <sub>PWA em JavaScript e Firebase</sub>
+    </td>
+  </tr>
+</table>
 
----
+**Projeto social:** Vamos Conversar?, site de um coletivo de Matão que aproxima a política da cidade de quem mora nela. Feito com Next.js, TypeScript e Notion.
 
-## 🛠️ Stack
+## Ensino
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Azure Databricks](https://img.shields.io/badge/-Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
-![Azure Data Factory](https://img.shields.io/badge/-Azure%20Data%20Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<a href="https://github.com/vitorh-nascimento/palestra_factectq_databricks"><img src="assets/palestra.webp" alt="Vitor no palco da Fatec Taquaritinga aponta para o telão" width="100%"></a>
 
----
+- **[Do cookie ao dashboard](https://github.com/vitorh-nascimento/palestra_factectq_databricks):** palestra na Fatec Taquaritinga, em novembro de 2026. Uma investigação de dados com SQL, dashboard e Genie, no Databricks gratuito.
+- **[Oficina de Dados](https://github.com/vitorh-nascimento/Oficina_de_Dados):** material de quatro dias, da estatística ao primeiro modelo de machine learning.
 
-## 🏅 Certificações
+## Certificações
 
 <table align="center">
   <tr>
@@ -68,21 +104,20 @@ Sou formado em Análise e Desenvolvimento de Sistemas pela **FATEC Taquaritinga*
   </tr>
 </table>
 
----
+## Formação
 
-## ⭐ Projetos em destaque
+- MBA em Data Science e Analytics, USP/Esalq
+- Análise e Desenvolvimento de Sistemas, Fatec Taquaritinga
 
-| Projeto | O que resolve | Ferramentas |
-|---|---|---|
-| ⚡ [**Energy-Our-World-in-Data**](https://github.com/vitorh-nascimento/Energy-Our-World-in-Data) | Pipeline ETL em camadas Bronze, Silver e Gold que organiza os dados de energia do Our World in Data para análise | Databricks · Python · Databricks Jobs |
-| 🍪 [**palestra_factectq_databricks**](https://github.com/vitorh-nascimento/palestra_factectq_databricks) | Demo da palestra na Fatec Taquaritinga: dados brutos de vendas até um dashboard executivo e um assistente conversacional | Databricks Asset Bundles · SQL · AI/BI Dashboards · Genie |
-| 🧰 [**Oficina_de_Dados**](https://github.com/vitorh-nascimento/Oficina_de_Dados) | Bases didáticas (colaboradores, clientes com erros intencionais e vendas) para ensinar limpeza, análise e visualização de dados | Google Colab · Python · Power BI · Tableau · Looker |
+Trabalho com dados desde 2021.
 
----
+## Tecnologias
 
-## 📫 Contato
+- **Dados:** Databricks, PySpark, SQL, Power BI, Azure Data Factory, Pandas, Jupyter
+- **Desenvolvimento:** Python, FastAPI, React, TypeScript, Firebase
 
-<p align="center">
-  <a href="mailto:vitor.nascimentoprofessional@outlook.com"><img src="https://img.shields.io/badge/-Outlook-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Outlook"></a>
-  <a href="https://www.linkedin.com/in/vitor-hugo-nascimento/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+## Contato
+
+Escreva sobre um projeto, uma palestra ou uma dúvida de dados.
+
+[vitor.nascimentoprofessional@outlook.com](mailto:vitor.nascimentoprofessional@outlook.com) · [LinkedIn](https://www.linkedin.com/in/vitor-hugo-nascimento/)
