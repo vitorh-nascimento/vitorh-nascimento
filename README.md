@@ -42,8 +42,8 @@ Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://quem-fica-mu.vercel.app/"><img src="assets/quem-fica.webp" alt="Tela de presença do Quem Fica" width="100%"></a><br>
-      <b><a href="https://quem-fica-mu.vercel.app/">Quem Fica</a></b><br>
+      <a href="https://quem-fica-app.vercel.app/"><img src="assets/quem-fica.webp" alt="Tela de presença do Quem Fica" width="100%"></a><br>
+      <b><a href="https://quem-fica-app.vercel.app/">Quem Fica</a></b><br>
       Organiza o jogo da semana: presença, times, placar e Pix.<br>
       <sub>PWA em JavaScript e Firebase</sub>
     </td>
@@ -54,8 +54,8 @@ Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas 
       <sub>React, TypeScript, Firebase e Capacitor</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://helian-extrato.vercel.app"><img src="assets/falta-em-casa.webp" alt="Resumo do mês no Falta em Casa" width="100%"></a><br>
-      <b><a href="https://helian-extrato.vercel.app">Falta em Casa</a></b><br>
+      <a href="https://falta-em-casa.vercel.app"><img src="assets/falta-em-casa.webp" alt="Resumo do mês no Falta em Casa" width="100%"></a><br>
+      <b><a href="https://falta-em-casa.vercel.app">Falta em Casa</a></b><br>
       Controla o mercado de casa: a meta do mês, a lista, a despensa e os preços.<br>
       <sub>PWA em JavaScript e Firebase</sub>
     </td>
