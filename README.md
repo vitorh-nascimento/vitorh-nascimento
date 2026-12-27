@@ -1,8 +1,8 @@
-<img src="assets/capa.webp" alt="Vitor Hugo Nascimento, engenheiro de dados e mentor técnico" width="100%">
+<a href="https://vitorhugonascimento.vercel.app"><img src="assets/capa.webp" alt="Vitor Hugo Nascimento, engenheiro de dados e mentor técnico" width="100%"></a>
 
 Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas e aplicativos que resolvem problemas do dia a dia.
 
-[LinkedIn](https://www.linkedin.com/in/vitor-hugo-nascimento/) · [E-mail](mailto:vitor.nascimentoprofessional@outlook.com) · Matão, São Paulo
+**[Site e portfólio](https://vitorhugonascimento.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/vitor-hugo-nascimento/) · [E-mail](mailto:vitor.nascimentoprofessional@outlook.com) · Matão, São Paulo
 
 ## Projetos de dados
 
@@ -120,4 +120,4 @@ Trabalho com dados desde 2021.
 
 Escreva sobre um projeto, uma palestra ou uma dúvida de dados.
 
-[vitor.nascimentoprofessional@outlook.com](mailto:vitor.nascimentoprofessional@outlook.com) · [LinkedIn](https://www.linkedin.com/in/vitor-hugo-nascimento/)
+[vitorhugonascimento.vercel.app](https://vitorhugonascimento.vercel.app) · [vitor.nascimentoprofessional@outlook.com](mailto:vitor.nascimentoprofessional@outlook.com) · [LinkedIn](https://www.linkedin.com/in/vitor-hugo-nascimento/)
