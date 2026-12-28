@@ -42,8 +42,8 @@ Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://quem-fica-app.vercel.app/"><img src="assets/quem-fica.webp" alt="Tela de presença do Quem Fica" width="100%"></a><br>
-      <b><a href="https://quem-fica-app.vercel.app/">Quem Fica</a></b><br>
+      <a href="https://quem-fica.web.app/"><img src="assets/quem-fica.webp" alt="Tela de presença do Quem Fica" width="100%"></a><br>
+      <b><a href="https://quem-fica.web.app/">Quem Fica</a></b><br>
       Organiza o jogo da semana: presença, times, placar e Pix.<br>
       <sub>PWA em JavaScript e Firebase</sub>
     </td>
