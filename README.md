@@ -41,26 +41,36 @@ Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas 
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://quem-fica-app.vercel.app/"><img src="assets/quem-fica.webp" alt="Tela de presença do Quem Fica" width="100%"></a><br>
       <b><a href="https://quem-fica-app.vercel.app/">Quem Fica</a></b><br>
       Organiza o jogo da semana: presença, times, placar e Pix.<br>
       <sub>PWA em JavaScript e Firebase</sub>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://helian-financas.helianapp.workers.dev/"><img src="assets/mes-em-flor.webp" alt="Tela de cartões do Mês em Flor" width="100%"></a><br>
       <b><a href="https://helian-financas.helianapp.workers.dev/">Mês em Flor</a></b><br>
       Mostra em qual fatura cada compra cai e quanto do mês já está comprometido.<br>
       <sub>React, TypeScript, Firebase e Capacitor</sub>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://falta-em-casa.vercel.app"><img src="assets/falta-em-casa.webp" alt="Resumo do mês no Falta em Casa" width="100%"></a><br>
       <b><a href="https://falta-em-casa.vercel.app">Falta em Casa</a></b><br>
       Controla o mercado de casa: a meta do mês, a lista, a despensa e os preços.<br>
       <sub>PWA em JavaScript e Firebase</sub>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://dia-redondo.web.app"><img src="assets/dia-redondo.webp" alt="Tela Hoje do Dia Redondo" width="100%"></a><br>
+      <b><a href="https://dia-redondo.web.app">Dia Redondo</a></b><br>
+      Divide o dia em três partes: fazer, cuidar e aproveitar. O descanso entra na agenda junto com as tarefas.<br>
+      <sub>PWA em JavaScript e Firebase</sub>
+    </td>
   </tr>
 </table>
+
+**Portfólio:** [meu site](https://vitorhugonascimento.vercel.app), em português e inglês. Feito com Astro, com [código público](https://github.com/vitorh-nascimento/portfolio).
 
 **Projeto social:** Vamos Conversar?, site de um coletivo de Matão que aproxima a política da cidade de quem mora nela. Feito com Next.js, TypeScript e Notion.
 
@@ -110,6 +120,11 @@ Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas 
 - Análise e Desenvolvimento de Sistemas, Fatec Taquaritinga
 
 Trabalho com dados desde 2021.
+
+## Inglês
+
+- [TOEFL ITP](https://vitorhugonascimento.vercel.app/ingles): 500 pontos, nível B1, em agosto de 2026. Oral B2, leitura B1 e gramática A2.
+- Curso completo no CCAA: 522 horas, concluído em julho de 2026.
 
 ## Tecnologias
 
