@@ -23,10 +23,10 @@ Construo plataformas Lakehouse em Databricks e, fora do expediente, ferramentas 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/vitorh-nascimento/Energy-Our-World-in-Data"><img src="assets/energia.webp" alt="Camadas Bronze, Silver e Gold do projeto" width="100%"></a><br>
+      <a href="https://github.com/vitorh-nascimento/Energy-Our-World-in-Data"><img src="assets/energia.webp" alt="Dashboard Energia no mundo, com a eletricidade gerada em 2024 e a parte renovável" width="100%"></a><br>
       <b><a href="https://github.com/vitorh-nascimento/Energy-Our-World-in-Data">Energia no mundo</a></b><br>
-      Pipeline em camadas com os dados públicos de energia do Our World in Data. A camada Gold está em andamento.<br>
-      <sub>Databricks, PySpark, SQL, Databricks Jobs</sub>
+      Leva os dados públicos de energia do Our World in Data até um dashboard e um Genie Space. Cada carga passa por 17 regras de qualidade, e as respostas do Genie são testadas com 41 perguntas.<br>
+      <sub>Databricks, PySpark, SQL, Asset Bundles, Genie</sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/vida-anotada.webp" alt="Fila de entrada do Vida Anotada com compras fictícias" width="100%"><br>
